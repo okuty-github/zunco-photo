@@ -1,0 +1,96 @@
+{
+ "px_per_unit": 1000,
+ "eyes": {
+  "rect": [
+   -0.46,
+   -0.21,
+   0.46,
+   0.13
+  ],
+  "tiles": [
+   {
+    "name": "b1",
+    "lid": 0.3,
+    "happy": 0
+   },
+   {
+    "name": "b2",
+    "lid": 0.55,
+    "happy": 0
+   },
+   {
+    "name": "b3",
+    "lid": 0.8,
+    "happy": 0
+   },
+   {
+    "name": "closed",
+    "lid": 1.0,
+    "happy": 0
+   },
+   {
+    "name": "h1",
+    "lid": 0.45,
+    "happy": 0.35
+   },
+   {
+    "name": "h2",
+    "lid": 0.8,
+    "happy": 0.7
+   },
+   {
+    "name": "happy",
+    "lid": 1.0,
+    "happy": 1.0
+   }
+  ]
+ },
+ "mouth": {
+  "rect": [
+   -0.22,
+   -0.6,
+   0.22,
+   -0.24
+  ],
+  "tiles": [
+   {
+    "name": "m22",
+    "open": 0.22
+   },
+   {
+    "name": "m34",
+    "open": 0.34
+   },
+   {
+    "name": "m46",
+    "open": 0.46
+   },
+   {
+    "name": "m60",
+    "open": 0.6
+   },
+   {
+    "name": "m72",
+    "open": 0.72
+   },
+   {
+    "name": "m86",
+    "open": 0.86
+   },
+   {
+    "name": "m112",
+    "open": 1.12
+   },
+   {
+    "name": "m124",
+    "open": 1.24
+   },
+   {
+    "name": "m136",
+    "open": 1.36
+   }
+  ]
+ },
+ "atlas_eyes_sha256": "92521feefd5cce4ab0628cda1d63840563feca05931a14f24d6496bf888a3fd2",
+ "atlas_mouth_sha256": "306426d9e94c023a0810b8ba4c4a4b4f6f57a3d4ef150ab0e3ed7b22ae99ff4f"
+}
